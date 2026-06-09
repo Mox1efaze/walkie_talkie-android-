@@ -3,6 +3,8 @@
 一款基于 Flutter 和 WebSocket 的实时对讲机式即时通讯应用，支持文字消息、语音对讲(Push-to-Talk)、图片消息、位置共享等核心功能。
 
 > **WalkieTalkie** —— 像对讲机一样说话，像聊天软件一样交流。
+> 拉去代码方式，运行 git clone https://github.com/Mox1efaze/walkie_talkie-android-.git 然后 flutter
+  pub get 和 npm install 安装依赖即可。
 
 ## 功能特性
 
